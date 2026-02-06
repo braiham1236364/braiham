@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil Profesional Brahiam Sandoval</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #edf8f2, #f7fcf9);
+      color: #1f2937;
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 24px auto;
+      padding: 16px;
+    }
+
+    /* ===== HEADER ===== */
+    .profile-header {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      background: #ffffff;
+      padding: 26px;
+      border-radius: 22px;
+      box-shadow: 0 14px 30px rgba(0,0,0,0.06);
+    }
+
+    .profile-header img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #9ad3b7;
+      box-shadow: 0 0 0 6px #e6f5ee;
+    }
+
+    .profile-info h1 {
+      margin: 0;
+      font-size: 26px;
+      color: #255f4b;
+    }
+
+    .profile-info h1::after {
+      content: "";
+      display: block;
+      width: 70px;
+      height: 3px;
+      background: #9ad3b7;
+      margin-top: 6px;
+      border-radius: 2px;
+    }
+
+    .profile-info p {
+      margin: 5px 0;
+      color: #4b5563;
+      font-size: 14px;
+    }
+
+    .actions {
+      margin-top: 14px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .actions a {
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 14px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .actions a:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-main {
+      background: #7bc8a4;
+      color: #ffffff;
+    }
+
+    .btn-outline {
+      background: #eef8f3;
+      color: #255f4b;
+      border: 1px solid #7bc8a4;
+    }
+
+    /* ===== GRID ===== */
+    .grid {
+      margin-top: 26px;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 22px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 22px;
+      border-radius: 20px;
+      box-shadow: 0 10px 22px rgba(0,0,0,0.05);
+    }
+
+    .card h2 {
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: #255f4b;
+    }
+
+    .card p {
+      line-height: 1.7;
+      text-align: justify;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .card ul {
+      padding-left: 18px;
+      margin: 6px 0;
+      font-size: 14px;
+    }
+
+    .card li {
+      margin-bottom: 6px;
+    }
+
+    /* ===== MOBILE ===== */
+    @media (max-width: 768px) {
+      .profile-header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .actions a {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="profile-header">
+    <img src="braiham.jpeg">
+    <div class="profile-info">
+      <h1>BRAHIAM ESTEBAN SANDOVAL JOYA</h1>
+      <p><strong>Estudiante · Administración de Empresas (Octavo semestre)</strong></p>
+      <p>Universidad Santo Tomás</p>
+
+      <div class="actions">
+        <a href="mailto:brahiam.sandoval@usantoto.edu.co" class="btn-main">📩 Correo institucional</a>
+        <a href="https://wa.me/573194468911" target="_blank" class="btn-outline">💬 WhatsApp</a>
+        <a href="tel:+573194468911" class="btn-outline">📞 Llamar</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTENIDO -->
+  <div class="grid">
+
+    <div class="card">
+      <h2>Perfil Profesional</h2>
+      <p>
+        Estudiante de octavo semestre de Administración de Empresas, responsable, analítico y orientado a resultados,
+        con capacidad para la toma de decisiones, el trabajo en equipo y la mejora de procesos empresariales.
+        Interesado en aportar al crecimiento y desarrollo sostenible de las organizaciones,
+        aplicando los conocimientos adquiridos durante su formación académica en contextos reales y profesionales.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Habilidades</h2>
+      <ul>
+        <li>Planeación y organización empresarial</li>
+        <li>Toma de decisiones estratégicas</li>
+        <li>Gestión administrativa y operativa</li>
+        <li>Trabajo en equipo y liderazgo</li>
+        <li>Comunicación asertiva</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Competencias Técnicas</h2>
+      <ul>
+        <li>Análisis de indicadores de gestión (KPI)</li>
+        <li>Elaboración y control de presupuestos</li>
+        <li>Planeación estratégica</li>
+        <li>Control administrativo</li>
+        <li>Excel intermedio (tablas dinámicas y fórmulas)</li>
+        <li>Elaboración de presentaciones ejecutivas</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Intereses Profesionales</h2>
+      <p>
+        Gestión administrativa y financiera, desarrollo organizacional,
+        mejora de procesos empresariales, planeación estratégica,
+        análisis de indicadores de gestión y fortalecimiento del talento humano.
+      </p>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
